@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PY Coaching — Pierre-Yves Lars | Coach Sportif</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Montserrat:wght@300;400;500;600;700;800&family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="assets/logo.png">
+    <link rel="apple-touch-icon" href="assets/logo.png">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav__container">
+            <a href="index.html" class="nav__logo">
+                <img class="nav__logo-svg" src="assets/logo.png" alt="PY Coaching Logo">
+                <span class="nav__logo-text">PY COACHING</span>
+            </a>
+            <div class="nav__links" id="navLinks">
+                <a href="index.html" class="nav__link nav__link--active">Accueil</a>
+                <a href="services.html" class="nav__link">Services</a>
+                <a href="about.html" class="nav__link">À propos</a>
+                <a href="gallery.html" class="nav__link">Galerie</a>
+                <a href="tarifs.html" class="nav__link">Tarifs</a>
+                <a href="contact.html" class="nav__link">Contact</a>
+            </div>
+            <a href="contact.html" class="nav__cta">Réserver</a>
+            <button class="nav__burger" id="navBurger" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero__bg">
+            <div class="hero__gradient"></div>
+            <div class="hero__noise"></div>
+            <div class="hero__grid-pattern"></div>
+        </div>
+        <div class="hero__container">
+            <div class="hero__content">
+                <div class="hero__badge" data-animate="fade-up" data-delay="0">
+                    <span class="hero__badge-dot"></span>
+                    Entraineur personnel & Professeur de Pilates
+                </div>
+                <h1 class="hero__title" data-animate="fade-up" data-delay="1">
+                    <span class="hero__title-line">Transformez</span>
+                    <span class="hero__title-line hero__title-line--accent">votre corps,</span>
+                    <span class="hero__title-line">dépassez vos</span>
+                    <span class="hero__title-line hero__title-line--accent">limites.</span>
+                </h1>
+                <p class="hero__subtitle" data-animate="fade-up" data-delay="2">
+                    Coaching personnalisé à Coutras avec Pierre-Yves Lars. 
+                    Renforcement musculaire, remise en forme et Pilates — 
+                    un accompagnement sur mesure pour atteindre vos objectifs.
+                </p>
+                <div class="hero__actions" data-animate="fade-up" data-delay="3">
+                    <a href="contact.html" class="btn btn--primary">
+                        <span>Commencer maintenant</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                    <a href="services.html" class="btn btn--ghost">Découvrir les services</a>
+                </div>
+            </div>
+            <div class="hero__visual" data-animate="fade-left" data-delay="2">
+                <div class="hero__image-frame">
+                    <div class="hero__image-placeholder">
+                        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=600&q=80" alt="Coach sportif dans une salle de sport" loading="eager">
+                    </div>
+                    <div class="hero__image-accent"></div>
+                </div>
+
+            </div>
+        </div>
+        <div class="hero__scroll-indicator" data-animate="fade-up" data-delay="4">
+            <span>Scroll</span>
+            <div class="hero__scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Services Preview -->
+    <section class="services-preview" id="services">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Services</span>
+                <h2 class="section-title">Un coaching adapté <br><em>à vos objectifs</em></h2>
+                <p class="section-subtitle">Des programmes sur mesure pour chaque profil, chaque ambition.</p>
+            </div>
+            <div class="services-preview__grid">
+                <div class="service-card" data-animate="fade-up" data-delay="0">
+                    <div class="service-card__icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M16 24L22 30L32 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <div class="service-card__number">01</div>
+                    <h3 class="service-card__title">Renforcement musculaire</h3>
+                    <p class="service-card__desc">Développez votre force et sculptez votre silhouette grâce à des programmes ciblés et progressifs.</p>
+                    <a href="services.html" class="service-card__link">
+                        En savoir plus
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                </div>
+                <div class="service-card" data-animate="fade-up" data-delay="1">
+                    <div class="service-card__icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <path d="M24 8C24 8 14 16 14 26C14 31.5228 18.4772 36 24 36C29.5228 36 34 31.5228 34 26C34 16 24 8 24 8Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M24 28V20M20 24H28" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="service-card__number">02</div>
+                    <h3 class="service-card__title">Remise en forme</h3>
+                    <p class="service-card__desc">Retrouvez énergie et vitalité avec un programme global adapté à votre niveau et votre rythme.</p>
+                    <a href="services.html" class="service-card__link">
+                        En savoir plus
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                </div>
+                <div class="service-card" data-animate="fade-up" data-delay="2">
+                    <div class="service-card__icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <path d="M24 12V36M16 20C16 20 20 16 24 16C28 16 32 20 32 20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="24" cy="24" r="16" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                    <div class="service-card__number">03</div>
+                    <h3 class="service-card__title">Pilates</h3>
+                    <p class="service-card__desc">Améliorez votre posture, votre souplesse et votre équilibre avec des séances de Pilates encadrées.</p>
+                    <a href="services.html" class="service-card__link">
+                        En savoir plus
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                </div>
+                <div class="service-card" data-animate="fade-up" data-delay="3">
+                    <div class="service-card__icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <path d="M14 34L24 14L34 34" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M18 26H30" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            <path d="M24 34V28" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="service-card__number">04</div>
+                    <h3 class="service-card__title">Perte de poids</h3>
+                    <p class="service-card__desc">Atteignez votre poids idéal grâce à un accompagnement alliant entraînement et conseils nutritionnels.</p>
+                    <a href="services.html" class="service-card__link">
+                        En savoir plus
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Preview -->
+    <section class="about-preview">
+        <div class="container">
+            <div class="about-preview__grid">
+                <div class="about-preview__image" data-animate="fade-right">
+                    <div class="about-preview__image-inner">
+                        <div class="about-preview__image-placeholder">
+                            <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=600&q=80" alt="Pierre-Yves Lars - Coach sportif" loading="lazy">
+                            <span>Photo de Pierre-Yves</span>
+                        </div>
+                    </div>
+                    <div class="about-preview__image-decoration"></div>
+                </div>
+                <div class="about-preview__content" data-animate="fade-left">
+                    <span class="section-tag">À propos</span>
+                    <h2 class="section-title">Pierre-Yves Lars</h2>
+                    <p class="about-preview__text">
+                        Passionné par le sport et le bien-être depuis plus de 10 ans, je mets mon expertise 
+                        au service de votre transformation. Entraineur personnel certifié et Professeur de Pilates, 
+                        je vous accompagne avec une approche personnalisée, bienveillante et exigeante.
+                    </p>
+                    <p class="about-preview__text">
+                        Chaque corps est unique, chaque objectif mérite un programme sur mesure. 
+                        Ensemble, nous construisons votre réussite.
+                    </p>
+                    <div class="about-preview__signature">
+                        <div class="about-preview__signature-line"></div>
+                        <span>Pierre-Yves Lars</span>
+                    </div>
+                    <a href="about.html" class="btn btn--outline">En savoir plus</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Témoignages</span>
+                <h2 class="section-title">Ce que disent <br><em>mes clients</em></h2>
+            </div>
+            <div class="testimonials__grid">
+                <div class="testimonial-card" data-animate="fade-up" data-delay="0">
+                    <div class="testimonial-card__stars">★★★★★</div>
+                    <blockquote class="testimonial-card__quote">
+                        "Pierre-Yves a complètement transformé ma façon de m'entraîner. 
+                        En 6 mois, j'ai retrouvé une forme que je n'avais plus depuis des années."
+                    </blockquote>
+                    <div class="testimonial-card__author">
+                        <div class="testimonial-card__avatar">S</div>
+                        <div>
+                            <div class="testimonial-card__name">Sophie M.</div>
+                            <div class="testimonial-card__detail">Remise en forme • 6 mois</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card testimonial-card--featured" data-animate="fade-up" data-delay="1">
+                    <div class="testimonial-card__stars">★★★★★</div>
+                    <blockquote class="testimonial-card__quote">
+                        "Un coach exceptionnel. Les séances de Pilates sont intenses mais toujours 
+                        adaptées. Pierre-Yves sait exactement comment nous motiver et nous pousser 
+                        au-delà de nos limites."
+                    </blockquote>
+                    <div class="testimonial-card__author">
+                        <div class="testimonial-card__avatar">M</div>
+                        <div>
+                            <div class="testimonial-card__name">Marc D.</div>
+                            <div class="testimonial-card__detail">Pilates • 1 an</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card" data-animate="fade-up" data-delay="2">
+                    <div class="testimonial-card__stars">★★★★★</div>
+                    <blockquote class="testimonial-card__quote">
+                        "J'ai perdu 15 kg grâce au programme de Pierre-Yves. Son approche 
+                        personnalisée et son suivi constant font toute la différence."
+                    </blockquote>
+                    <div class="testimonial-card__author">
+                        <div class="testimonial-card__avatar">L</div>
+                        <div>
+                            <div class="testimonial-card__name">Laurent P.</div>
+                            <div class="testimonial-card__detail">Perte de poids • 8 mois</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="cta__bg">
+            <div class="cta__pattern"></div>
+        </div>
+        <div class="container">
+            <div class="cta__content" data-animate="fade-up">
+                <h2 class="cta__title">Prêt à commencer<br><em>votre transformation ?</em></h2>
+                <p class="cta__text">Réservez votre première séance d'évaluation gratuite et découvrez un coaching sur mesure.</p>
+                <div class="cta__actions">
+                    <a href="contact.html" class="btn btn--primary btn--large">
+                        <span>Réserver ma séance</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                    <a href="tel:0678172791" class="cta__phone">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M3 5C3 4.44772 3.44772 4 4 4H7.28L8.62 8.01L6.89 9.26C7.77 11.04 8.96 12.23 10.74 13.11L11.99 11.38L15.99 12.72V16C15.99 16.5523 15.5523 17 15 17C8.37 17 3 11.63 3 5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        06 78 17 27 91
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <img class="footer__logo" src="assets/logo.png" alt="PY Coaching Logo">
+                    <p class="footer__tagline">Entraineur personnel & Professeur de Pilates à Coutras</p>
+                    <div class="footer__social">
+                        <a href="https://instagram.com/py_coach_sportif" class="footer__social-link" aria-label="Instagram" target="_blank">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <rect x="2" y="2" width="20" height="20" rx="5"/>
+                                <circle cx="12" cy="12" r="5"/>
+                                <circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/>
+                            </svg>
+                        </a>
+                        <a href="https://facebook.com/py_coach_sportif" class="footer__social-link" aria-label="Facebook" target="_blank">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer__nav">
+                    <h4 class="footer__nav-title">Navigation</h4>
+                    <a href="index.html" class="footer__nav-link">Accueil</a>
+                    <a href="services.html" class="footer__nav-link">Services</a>
+                    <a href="about.html" class="footer__nav-link">À propos</a>
+                    <a href="gallery.html" class="footer__nav-link">Galerie</a>
+                    <a href="tarifs.html" class="footer__nav-link">Tarifs</a>
+                    <a href="contact.html" class="footer__nav-link">Contact</a>
+                </div>
+                <div class="footer__contact">
+                    <h4 class="footer__nav-title">Contact</h4>
+                    <a href="tel:0678172791" class="footer__nav-link">06 78 17 27 91</a>
+                    <a href="mailto:pycoaching.pro@gmail.com" class="footer__nav-link">pycoaching.pro@gmail.com</a>
+                    <span class="footer__nav-link">Coutras, France</span>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <span>© 2026 PY Coaching. Tous droits réservés.</span>
+                <span>Site réalisé avec ❤️</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
